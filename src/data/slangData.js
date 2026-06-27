@@ -1,0 +1,32 @@
+export const slangData = [
+  { term: "Bet", definition: "Agreement, approval, or confirmation", type: "verb", example: "You're coming to the party? Bet." },
+  { term: "Cap", definition: "A lie or falsehood", type: "noun", example: "He said he bought a Ferrari, but that's cap." },
+  { term: "No cap", definition: "Telling the truth; seriously", type: "phrase", example: "This is the best burger I've ever had, no cap." },
+  { term: "Drip", definition: "A cool, stylish sense of fashion", type: "noun", example: "Look at his new shoes, he's got drip." },
+  { term: "Bussin", definition: "Extremely good (usually referring to food)", type: "adjective", example: "These tacos are bussin." },
+  { term: "Ghost", definition: "To suddenly cut off all communication with someone", type: "verb", example: "We went on two dates and then she ghosted me." },
+  { term: "Rizz", definition: "Charisma or ability to attract romantic interests", type: "noun", example: "He's got that unspoken rizz." },
+  { term: "Salty", definition: "Upset, angry, or bitter", type: "adjective", example: "He's just salty because he lost the game." },
+  { term: "Slay", definition: "To do something exceptionally well", type: "verb", example: "You slay in that outfit!" },
+  { term: "Sus", definition: "Suspicious; giving the impression that something is questionable", type: "adjective", example: "That guy hanging out in the alley looks really sus." },
+  { term: "Vibe check", definition: "Assessing someone's mood or attitude", type: "phrase", example: "Time for a vibe check, everyone seems stressed." },
+  { term: "Rent-free", definition: "When you can't stop thinking about someone or something", type: "phrase", example: "That song is living rent-free in my head." },
+  { term: "Cheugy", definition: "Outdated, trying too hard, or uncool", type: "adjective", example: "Those minion memes are so cheugy." },
+  { term: "Main character energy", definition: "Acting like the star of one's own life", type: "phrase", example: "She walked into the room with total main character energy." },
+  { term: "Gatekeep", definition: "Controlling or restricting access to something", type: "verb", example: "Don't gatekeep that playlist, drop the link!" },
+  { term: "Gaslight", definition: "Manipulating someone to make them question their own reality", type: "verb", example: "Stop trying to gaslight me, I know what I saw." },
+  { term: "Girlboss", definition: "A woman whose success is defined in opposition to the masculine business world", type: "noun", example: "She's totally girlbossing her way to the top." },
+  { term: "Ick", definition: "A sudden feeling of disgust or repulsion toward someone you were previously attracted to", type: "noun", example: "When he chewed with his mouth open, it gave me the ick." },
+  { term: "Mid", definition: "Mediocre, not very good", type: "adjective", example: "That movie was completely mid." },
+  { term: "NPC", definition: "Someone who blindly follows trends or lacks independent thought", type: "noun", example: "He just repeats what everyone else says, total NPC behavior." },
+];
+
+export const achievementsList = [
+  { id: 'first_game', title: 'First Blood', description: 'Play your first game', icon: '🎮' },
+  { id: 'streak_3', title: 'On Fire', description: 'Reach a 3-day streak', icon: '🔥' },
+  { id: 'streak_7', title: 'Unstoppable', description: 'Reach a 7-day streak', icon: '☄️' },
+  { id: 'level_5', title: 'Rising Star', description: 'Reach level 5', icon: '⭐' },
+  { id: 'level_10', title: 'Slang Lord', description: 'Reach level 10', icon: '👑' },
+  { id: 'speed_demon', title: 'Speed Demon', description: 'Score 10/10 in Speed Round', icon: '⚡' },
+  { id: 'perfect_guess', title: 'Flawless', description: 'Score 10/10 in Guess mode', icon: '💯' },
+];
